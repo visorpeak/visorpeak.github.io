@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fffadd;
+  font-family: Sora, sans-serif;
+  color: #333;
+}
+
+.banner {
+  background-color: #fac15f;
+  padding: 24px;
+  text-align: center;
+  margin: 4px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+header {
+  background-color: #1d342e;
+  color: #fac15f;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 24px 16px;
+  align-items: center;
+}
+
+.nav-interne {
+  background-color: #1d342eb3;
+  color: #fffadd;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  align-items: center;
+  gap: 24px;
+}
+
+.second-title {
+  font-size: 36px;
+  font-weight: bold;
+}
+.nav-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-title {
+  font-family: "Made Soulmaze", sans-serif;
+  font-weight: bold;
+  font-size: 48px;
+}
+
+.header-link {
+  color: #fffadd;
+}
+
+.bouton {
+  background-color: #fac15f;
+  color: #333;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.bouton-second {
+  background-color: #1d342e;
+  color: #fac15f;
+}
+
+.horaire {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: 24px;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+.plats {
+  display: flex;
+  flex-direction: row;
+  padding: 48px;
+  gap: 16px;
+}
+
+.plat {
+  background-color: #1d342e;
+  color: #fffadd;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 32px;
+  flex: 1;
+  border-radius: 4px;
+}
+
+.plats-avant {
+  background-color: #fac15f;
+  margin: 4px;
+  border-radius: 4px;
+}
+
+.nom-plat {
+  color: #fac15f;
+  font-size: 24px;
+}
+
+footer {
+  background-color: #1d342e;
+  color: #fac15f;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 48px 16px;
+}
+
+/* BRUNCH CSS */
+
+/* balises génériques custom pour la page brunch */
+
+.h2-brunch {
+  padding: 24px;
+  text-align: center;
+  background-color: #fac15f;
+  border-top: 4px solid #1d342e;
+  border-bottom: 4px solid #1d342e;
+}
+
+.h3-brunch {
+  padding: 24px;
+  text-align: center;
+  background-color: #1d342e;
+  color: #fac15f;
+}
+
+/* Les différentes sections de la page brunch */
+
+.title-brunch {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  align-items: center;
+}
+
+.banner-brunch-buffet {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.banner-brunch-adult {
+  display: flex;
+  padding: 24px;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+.banner-brunch-kid {
+  display: flex;
+  padding: 24px;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* Formatage de la carte buffet */
+
+.card-brunch-buffet {
+  display: flex;
+  padding: 24px;
+  justify-content: space-between;
+}
+
+/* Formatage carte option du brunch pour adultes/enfants */
+
+.card-brunch-option {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  flex: 1;
+  border: 4px solid #1d342e;
+}
+
+.content-brunch-option {
+  display: flex;
+  padding: 24px;
+}
+
+.infos-brunch-option {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  justify-content: space-between;
+  flex: 1;
+  justify-content: center;
+  gap: 24px;
+}
